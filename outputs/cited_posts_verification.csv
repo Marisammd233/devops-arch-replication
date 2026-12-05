@@ -1,0 +1,20 @@
+﻿Footnote,Site,PostID,Paper_Group,Status,CreationDate,Views,Score,Answers,HasAccepted,SpanHours,Paper_Claims,Title
+17,DevOps SE,3498,Configuration,Active,2018-03-01,14061,4,1,True,0.52,8000 views,In ansible how to select specific tasks in a role according to the playbook or a more general parameter?
+18,DevOps SE,105,Configuration,Active,2017-02-28,369,8,1,False,,Ansible + runit jar config,Ansible playbook for configuring runit to supervise an uberjar?
+19,Stack Overflow,38440876,The Complexity of (Micro) Services at the Design Level,Active,2016-07-18,17154,10,4,False,,Highest viewed in group,Stand up select services with docker-compose
+20,DevOps SE,2320,The Complexity of (Micro) Services at the Design Level,Active,2017-10-14,669,10,3,False,,Most favorite in group,How can I ensure consistency between new microservices?
+21,Stack Overflow,56696750,The Complexity of (Micro) Services at the Design Level,Active,2019-06-21,601,1,1,True,5.67,Synchronizing microservices versions,How do I manage micro services with DevOps?
+22,DevOps SE,2105,Security,Active,2017-09-21,4743,11,2,True,0.13,Jenkins Master vs Slave security,Is it ok to have a Jenkins Server without slave node?
+23,Stack Overflow,55281504,Security,Active,2019-03-21,2962,2,2,False,,2000 views,Azure Function custom API Authentication
+24,Stack Overflow,34938674,Container,Active,2016-01-22,3590,2,1,False,,Highest viewed in group,How to run docker containers on different machines
+25,DevOps SE,2157,Container,Active,2017-09-26,3097,8,2,True,0.99,Highest scored on DevOps SE,Service backend/frontend in one or two containers?
+26,DevOps SE,711,Availability and Scalability of Services,Active,2017-03-29,41553,52,3,True,33.99,"16000 views, 17 favorites, 40 score",How do you calculate the compound Service Level Agreement (SLA) for cloud services?
+27,DevOps SE,2779,Availability and Scalability of Services,Active,2017-12-04,707,3,1,True,1054.74,Azure Service Fabric availability,availability calculation of a azure service fabric stateful application
+28,Stack Overflow,48134800,Availability and Scalability of Services,Active,2018-01-07,1073,4,2,True,0.53,Scalability & HA with/without Docker,Deploying Go apps with micro-service architecture in containers or not in containers?
+29,DevOps SE,1195,Logging and Monitoring,Active,2017-05-18,1318,7,2,True,39.9,Monitoring microservice inside Docker,How do you monitor Node Micro services running inside of Docker Containers?
+30,DevOps SE,8952,Deployment,Active,2019-08-21,205,1,1,False,,Tracking deployed microservice instances,Microservices Deployment Manager
+31,DevOps SE,2542,Setup and Architect DevOps Pipelines,Active,2017-11-13,6961,8,1,True,1.21,"5000 views, 5 favorites, 7 scores (also cited in Test)",CI/CD for microservices in monorepo on Gitlab
+32,DevOps SE,731,Test,Active,2017-03-30,1124,8,3,False,,Highest scored in Test group,How to test a cluster of microservices?
+33,Stack Overflow,54535981,Database,Active,2019-02-05,2432,1,1,True,27.37,Highest viewed on SO in Database,Change MySQL RDS storage type from magnetic to SSD/Provisioned IOPS using Cloud Formation
+34,DevOps SE,4058,Database,Active,2018-05-04,389,7,2,False,,Read-only DB inside Docker containers,"Is this an appropriate architecture, or can improvements be made?"
+35,Stack Overflow,54837671,Staging and Production,Active,2019-02-23,1957,7,4,False,,Highest views/favorites/scores in group,How to manage multiple staging environment in between transition from monolithic to microservice architecture

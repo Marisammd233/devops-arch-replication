@@ -1,0 +1,12 @@
+﻿label,tagged,count_up_to_2021_06_30,count_all_time
+Paper baseline: devops + architecture,devops;architecture,25,42
+Paper baseline: devops + microservices,devops;microservices,30,50
+Paper baseline: azure-devops + architecture,azure-devops;architecture,6,9
+Paper baseline: azure-devops + microservices,azure-devops;microservices,7,10
+Omitted tag: kubernetes + architecture,kubernetes;architecture,41,72
+Omitted tag: docker + architecture,docker;architecture,69,92
+Omitted tag: continuous-integration + architecture,continuous-integration;architecture,11,14
+Omitted tag: continuous-delivery + architecture,continuous-delivery;architecture,0,0
+Omitted tag: kubernetes + microservices,kubernetes;microservices,363,549
+Omitted tag: docker + microservices,docker;microservices,571,769
+Omitted tag: terraform + architecture,terraform;architecture,1,5
